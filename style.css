@@ -1,0 +1,351 @@
+  body {
+      background-color: #f5f6fa;
+      padding-bottom: 30px;
+  }
+
+  .page-title {
+      color: #263238;
+  }
+
+  .post-card {
+      border: none;
+      border-radius: 12px;
+
+  }
+
+  .post-content {
+      color: #666;
+      line-height: 1.7;
+  }
+
+
+
+
+/* Dashboard Style */
+
+body {
+    background-color: #f4f7f5;
+}
+
+
+/* Mobile Navbar */
+
+.mobile-navbar {
+    background-color: #183d35;
+    padding: 12px 20px;
+}
+
+.mobile-navbar .navbar-brand {
+    font-weight: bold;
+}
+
+
+/* Sidebar */
+
+.sidebar {
+    background-color: #183d35;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #397a63;
+}
+
+
+/* Main Content */
+
+.main-content {
+    padding: 30px;
+}
+
+
+/* Posts Cards */
+
+.post-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.post-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.post-card .card-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.post-card .card-text {
+    color: #666;
+}
+
+.post-card .badge {
+    align-self: flex-start;
+}
+
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .sidebar {
+        min-height: auto;
+        padding: 20px 15px;
+    }
+
+    .logo {
+        display: none;
+    }
+
+    .main-content {
+        padding: 20px 12px;
+    }
+
+}
+
+
+/* ===== Public Website ===== */
+
+.site-navbar {
+    background-color: #183d35;
+    padding: 14px 0;
+}
+
+.site-navbar .navbar-brand {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.site-navbar .nav-link {
+    color: #cfe0d9;
+    padding: 8px 14px;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    color: #ffffff;
+}
+
+
+/* Hero */
+
+.hero {
+    background-color: #e8f1ec;
+    padding: 48px 0;
+}
+
+.hero h1 {
+    color: #183d35;
+    font-size: 34px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.hero p {
+    color: #4f625c;
+    max-width: 560px;
+    margin: 0;
+    line-height: 1.8;
+}
+
+.hero-tag {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #397a63;
+    font-size: 13px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.btn-site {
+    background-color: #183d35;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+}
+
+.btn-site:hover {
+    background-color: #397a63;
+    color: #ffffff;
+}
+
+
+/* Sections */
+
+.section {
+    padding: 40px 0 0 0;
+}
+
+.section h2 {
+    color: #263238;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.section-sub {
+    color: #666;
+    margin-top: 5px;
+}
+
+
+/* Category pills */
+
+.category-pill {
+    display: inline-block;
+    background-color: #ffffff;
+    border: 1px solid #d7e4de;
+    color: #183d35;
+    font-size: 14px;
+    padding: 7px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.category-pill:hover {
+    background-color: #183d35;
+    border-color: #183d35;
+    color: #ffffff;
+}
+
+.category-pill.active {
+    background-color: #397a63;
+    border-color: #397a63;
+    color: #ffffff;
+}
+
+
+/* Post cards */
+
+.site-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.site-card {
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.site-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.site-card .card-body {
+    padding: 20px;
+}
+
+.badge-category {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #e8f1ec;
+    color: #397a63;
+    font-weight: normal;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.site-card-title {
+    margin-bottom: 10px;
+    color: #263238;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.site-card-text {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+/* Post details */
+
+.post-cover {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.post-title {
+    color: #183d35;
+    font-weight: bold;
+}
+
+.post-meta {
+    color: #7b8b86;
+    font-size: 14px;
+}
+
+.post-body {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.back-link {
+    color: #397a63;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: #183d35;
+}
+
+
+/* Footer */
+
+.site-footer {
+    background-color: #183d35;
+    color: #cfe0d9;
+    padding: 25px 0;
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+
+/* Show only the first lines of long text (design only, no PHP needed) */
+.site-card-text,
+.post-card .card-text,
+.short-text {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.post-body {
+    white-space: pre-line;
+}
